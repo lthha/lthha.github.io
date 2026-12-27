@@ -316,6 +316,24 @@ a:hover {
   align-self: flex-start;
 }
 
+/* Phones: drop the logo and stack the dates under the text */
+@media (max-width: 600px) {
+  .edu-logo {
+    display: none;
+  }
+
+  .edu-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 16px 18px;
+  }
+
+  .edu-badge {
+    margin-left: 0;
+  }
+}
+
 /* ── NEWS ───────────────────────────────────────────── */
 #news {
   background: var(--bg);
