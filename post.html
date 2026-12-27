@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Blog Post – Hong Ha LE</title>
     <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700&family=DM+Sans:wght@400;500&family=DM+Mono&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=DM+Sans:wght@400;500&family=DM+Mono&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
@@ -23,10 +23,10 @@
 
     <style>
         :root {
-            --bg: #f7f5f0;
-            --text: #2c2c3a;
-            --accent: #c8773a;
-            --serif: 'Playfair Display', Georgia, serif;
+            --bg: #ffffff;
+            --text: #1f1f1f;
+            --accent: #2563a8;
+            --heading: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
             --sans: 'DM Sans', sans-serif;
             --mono: 'DM Mono', monospace;
         }
@@ -43,21 +43,18 @@
             max-width: 800px;
             margin: 0 auto;
             background: white;
-            padding: 60px;
-            border-radius: 15px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
         }
 
         /* Typography matching your personal brand */
         #content h1 {
-            font-family: var(--serif);
+            font-family: var(--heading);
             font-size: 2.5rem;
             margin-bottom: 20px;
             color: var(--text);
         }
 
         #content h2 {
-            font-family: var(--serif);
+            font-family: var(--heading);
             margin-top: 40px;
             border-bottom: 1px solid #eee;
             padding-bottom: 10px;
@@ -66,7 +63,7 @@
         #content p {
             margin-bottom: 20px;
             font-size: 1.05rem;
-            color: #3d3d4f;
+            color: var(--text);
         }
 
         #content code {
@@ -78,8 +75,8 @@
         }
 
         #content pre {
-            background: #1a1a2e;
-            color: #e8e4da;
+            background: #f7f7f7;
+            color: var(--text);
             padding: 20px;
             border-radius: 8px;
             overflow-x: auto;
