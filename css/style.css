@@ -347,6 +347,22 @@ a:hover {
   font-weight: 500;
 }
 
+/* Home page: news sits in a bordered panel that scrolls once the list gets long */
+.news-panel {
+  max-height: 350px;
+  overflow-y: auto;
+  padding: 0 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+/* Phones: show the whole list, no scrolling inside the page */
+@media (max-width: 600px) {
+  .news-panel {
+    max-height: none;
+  }
+}
+
 /* ── PUBLICATIONS ───────────────────────────────────── */
 #publications {
   background: var(--surface);
